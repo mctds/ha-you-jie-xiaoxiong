@@ -6,7 +6,6 @@ from dataclasses import dataclass
 
 from homeassistant.components.sensor import SensorEntity, SensorEntityDescription
 from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import CURRENCY_YUAN
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
@@ -64,7 +63,7 @@ class YouJieSensor(CoordinatorEntity[YouJieCoordinator], SensorEntity):
             configuration_url=SOURCE_URL,
         )
         if description.price_key is not None:
-            self._attr_native_unit_of_measurement = f"{CURRENCY_YUAN}/升"
+            self._attr_native_unit_of_measurement = "元/升"
             self._attr_suggested_display_precision = 2
 
     @property
