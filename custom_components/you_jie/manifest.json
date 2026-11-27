@@ -1,0 +1,10 @@
+{
+  "domain": "you_jie",
+  "name": "小熊油耗油价",
+  "codeowners": ["@mctds"],
+  "config_flow": true,
+  "documentation": "https://www.xiaoxiongyouhao.com/fprice/",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "version": "1.0.0"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "小熊油耗油价",
+  "config": {
+    "step": {
+      "user": {
+        "title": "选择油价地区",
+        "description": "数据来自小熊油耗全国省级油价表，每 3 小时更新一次。",
+        "data": {
+          "province": "省级地区"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接小熊油耗，请稍后重试",
+      "invalid_source": "源站没有返回所选地区的完整油价"
+    },
+    "abort": {
+      "already_configured": "该地区已经配置"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Xiaoxiong Oil Prices",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select a price region",
+        "description": "Data comes from Xiaoxiong's national provincial price table and refreshes every 3 hours.",
+        "data": {
+          "province": "Province-level region"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to Xiaoxiong",
+      "invalid_source": "The source did not return complete prices for this region"
+    },
+    "abort": {
+      "already_configured": "This region is already configured"
+    }
+  }
+}
