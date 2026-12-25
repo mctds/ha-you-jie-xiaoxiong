@@ -20,16 +20,16 @@
 | `sensor.you_jie_0` | 0# 柴油价格 |
 | `sensor.you_jie_info` | 地区、数据日期和下次调价 |
 
-## 通过 HACS 安装
+## 通过 Marketplace 或 HACS 安装
 
-1. 打开 HACS → 集成。
-2. 右上角菜单选择“自定义存储库”。
+1. Home Assistant 2026.11 及以上：打开 设置 → Marketplace（应用市场）；旧版使用 HACS → 集成。
+2. 在菜单中选择“自定义存储库”。
 3. 添加 `https://github.com/mctds/ha-you-jie-xiaoxiong`，类别选择“集成”。
 4. 安装“小熊油耗油价”并重启 Home Assistant。
 5. 在“设置 → 设备与服务 → 添加集成”中搜索“小熊油耗油价”。
 6. 从下拉列表选择需要的省级地区。
 
-如需替换旧版 `you_jie`，请先备份 `/config/custom_components/you_jie`，再由 HACS 安装本仓库。
+如需替换旧版 `you_jie`，请先备份 `/config/custom_components/you_jie`，再由 Marketplace 或 HACS 安装本仓库。
 
 ## 手动安装
 

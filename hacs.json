@@ -1,4 +1,6 @@
 {
   "name": "小熊油耗油价",
-  "render_readme": true
+  "country": [
+    "CN"
+  ]
 }
